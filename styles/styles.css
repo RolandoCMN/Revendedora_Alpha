@@ -1,0 +1,109 @@
+h1{
+    font-size: 35px;
+    color: #fffdfd;
+}
+
+h2{
+    color: #fffdfd;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #943333;
+    border-radius: 17px;
+}
+
+h3{
+    font-size: 40px;
+    text-align: justify;
+    color: #fffdfd;
+    background-color: #8a580d;
+}
+
+p{
+    text-align: justify;
+}
+
+body{
+    width: 1280;
+    margin-right: auto;
+    margin-left: auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    color: #ffffff;
+    background-attachment: fixed;
+}
+
+header{
+    background-color: #631c1f;
+    padding-bottom: 10px; 
+    border-radius: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+nav{
+    background-color: #943333;
+    height: 70px;
+    margin: 20px;
+}
+
+a{
+    text-decoration: none;
+    padding: 5px;
+    display: inline-block;
+    width: 170px;
+    font-size: 27px;
+    margin-top: 20px;
+}
+a:link, a:visited{
+    color: #ca7b30;
+}
+
+a:hover{
+    color: #ffffff;
+    background-color: #c48220;
+    font-style: oblique;
+    font-size: 33px;
+}
+
+#map{
+    text-align: center;
+}
+
+div{
+    text-align: center;
+}
+
+#dados{
+    text-align: center;
+}
+
+.contact{
+     text-decoration: none;
+     width: 50%;
+     color: #c48220;
+     display: block;
+     font-size: 30px;
+     text-align: center;
+     
+}
+
+.contatos:link,.contatos:visited{
+    color: #d1a35d;
+}
+
+.contatos:hover{
+    font-size: 33px;
+    font-style: oblique;
+}
+
+.image{
+   text-align: center;
+   margin-bottom: 20px;
+}
+.images{
+   text-align: left;
+}
+
+
+
+
+
+
